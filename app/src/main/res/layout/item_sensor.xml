@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="@android:color/darker_gray">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre del sensor"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/tvTipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo:"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvFabricante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fabricante:"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvResolucion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resolución:"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvRango"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rango máximo:"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
